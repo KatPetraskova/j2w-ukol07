@@ -1,0 +1,6 @@
+#FileLock
+#Sun Nov 30 12:23:48 CET 2025
+hostName=192.168.0.206
+id=19ad4812a8ebaa0e973e3cf5c27a071c944d4dfe210
+method=file
+server=192.168.0.206\:53235
